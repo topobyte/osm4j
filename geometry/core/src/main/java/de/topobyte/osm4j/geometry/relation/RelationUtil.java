@@ -19,10 +19,12 @@ package de.topobyte.osm4j.geometry.relation;
 
 import java.util.ArrayList;
 import java.util.Collection;
+import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
-import java.util.Set;
+import java.util.Map;
 
+import de.topobyte.osm4j.core.model.util.OsmModelUtil;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -69,33 +71,58 @@ public class RelationUtil
 			// Try to assemble a ring for the way
 			while (!ring.isClosed()) {
 				long last = ring.getLast();
-				Set<OsmWay> waySet = wayTailMap.getForKey(last);
-				boolean accept = false;
-				Iterator<OsmWay> iter = waySet.iterator();
+
+				List<WaySegment> segments = ring.getSegments();
+				WaySegment lastSegment = segments.get(segments.size() - 1);
+				long prevNode = lastSegment
+						.getNodeId(lastSegment.getNumberOfNodes() - 2);
+
+				Map<OsmWay, Integer> candidatesWithCount = wayTailMap.get(last);
+				Iterator<OsmWay> candidatesIter = candidatesWithCount.keySet()
+						.iterator();
+
 				OsmWay take = null;
-				while (iter.hasNext()) {
-					take = iter.next();
-					if (ring.getWaySet().contains(take)) {
-						// do not allow the same way to be included twice.
+				Map<Long, OsmWay> candidatesByNextNode = new HashMap<>();
+
+				while (candidatesIter.hasNext()) {
+					OsmWay candidate = candidatesIter.next();
+					if (ring.getWaySet().contains(candidate)
+							|| OsmModelUtil.isClosed(candidate)) {
+						// do not allow the same way to be included twice
+						// do not include closed ways as they are separate rings
+						// themselves
 						continue;
 					}
-					accept = true;
-					break;
-				}
-				if (!accept) {
-					// Unable to find a way to extend the chain of ways
-					// System.out.println("none found for: " + last + "," +
-					// ring.getFirst() +
-					// " size: " + ring.segments.size());
-					// System.out.println(ring.segments.get(ring.segments.size()-1).getWay().getId());
-					break;
+					// do not go back in exactly the same direction
+					long nextNode = getNextNode(candidate, last);
+					if (nextNode == prevNode) {
+						continue;
+					}
+
+					/*
+					 * If there is a way included multiple times or ways going
+					 * in the same directions, take one of them first. The
+					 * reason is that such ways most likely belong to different
+					 * adjacent rings, so one of them needs to be taken, instead
+					 * of building the outer ring.
+					 */
+					if (candidatesWithCount.get(candidate) > 1
+							|| candidatesByNextNode.containsKey(nextNode)) {
+						take = candidate;
+						break;
+					}
+
+					candidatesByNextNode.put(nextNode, candidate);
 				}
 				if (take == null) {
-					// can't be null, but avoid warning.
-					break;
+					if (candidatesByNextNode.isEmpty()) {
+						// Unable to find a way to extend the chain of ways
+						break;
+					}
+					take = candidatesByNextNode.values().iterator().next();
 				}
 
-				// Extend the current ring with the found way..
+				// Extend the current ring with the found way...
 				ring.addWay(take);
 
 				// And remove it from the set of ways...
@@ -109,6 +136,14 @@ public class RelationUtil
 		}
 
 		return rings;
+	}
+
+	private static long getNextNode(OsmWay way, long startNode)
+	{
+		if (way.getNodeId(0) == startNode) {
+			return way.getNodeId(1);
+		}
+		return way.getNodeId(way.getNumberOfNodes() - 2);
 	}
 
 	/**
@@ -137,7 +172,7 @@ public class RelationUtil
 	/**
 	 * For each ring in this collection of rings, check whether it is closed. If
 	 * not, print some status information.
-	 * 
+	 *
 	 * @param missingEntitiesStrategy
 	 */
 	public static void checkRings(Collection<ChainOfWays> rings,
