@@ -1,0 +1,941 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osm version="0.6" generator="osmium/1.18.0">
+  <bounds minlat="57.49764" minlon="20.85166" maxlat="59.99705" maxlon="28.21426"/>
+  <node id="580375787" version="2" timestamp="2010-11-02T17:11:13Z" lat="59.3759647" lon="24.0523296"/>
+  <node id="974838146" version="1" timestamp="2010-11-02T17:06:30Z" lat="59.378449" lon="24.0534926"/>
+  <node id="974838186" version="1" timestamp="2010-11-02T17:06:30Z" lat="59.3774433" lon="24.0594762"/>
+  <node id="974838199" version="1" timestamp="2010-11-02T17:06:31Z" lat="59.376017" lon="24.0514961"/>
+  <node id="974838207" version="1" timestamp="2010-11-02T17:06:31Z" lat="59.373705" lon="24.0568558"/>
+  <node id="974838246" version="1" timestamp="2010-11-02T17:06:32Z" lat="59.3697424" lon="24.0583247"/>
+  <node id="974838247" version="1" timestamp="2010-11-02T17:06:32Z" lat="59.3767014" lon="24.0547253"/>
+  <node id="974838256" version="1" timestamp="2010-11-02T17:06:32Z" lat="59.3787519" lon="24.0606762"/>
+  <node id="974838294" version="1" timestamp="2010-11-02T17:06:33Z" lat="59.3767382" lon="24.0608529"/>
+  <node id="974838302" version="1" timestamp="2010-11-02T17:06:33Z" lat="59.3697492" lon="24.0608299"/>
+  <node id="974838340" version="1" timestamp="2010-11-02T17:06:34Z" lat="59.3753744" lon="24.0531904"/>
+  <node id="974838351" version="1" timestamp="2010-11-02T17:06:34Z" lat="59.3779406" lon="24.0600762"/>
+  <node id="974838361" version="1" timestamp="2010-11-02T17:06:34Z" lat="59.3741223" lon="24.0568847"/>
+  <node id="974838389" version="1" timestamp="2010-11-02T17:06:35Z" lat="59.3690769" lon="24.0588411"/>
+  <node id="974838393" version="1" timestamp="2010-11-02T17:06:35Z" lat="59.3770765" lon="24.0548289"/>
+  <node id="974838479" version="1" timestamp="2010-11-02T17:06:37Z" lat="59.369759" lon="24.0627753"/>
+  <node id="974838498" version="1" timestamp="2010-11-02T17:06:37Z" lat="59.3748876" lon="24.0550787"/>
+  <node id="974838517" version="1" timestamp="2010-11-02T17:06:38Z" lat="59.3791242" lon="24.059558"/>
+  <node id="974838575" version="1" timestamp="2010-11-02T17:06:39Z" lat="59.3689272" lon="24.0598379"/>
+  <node id="974838603" version="1" timestamp="2010-11-02T17:06:40Z" lat="59.378474" lon="24.0526307"/>
+  <node id="974838660" version="1" timestamp="2010-11-02T17:06:41Z" lat="59.376243" lon="24.0538907"/>
+  <node id="974838688" version="1" timestamp="2010-11-02T17:06:41Z" lat="59.3767971" lon="24.0613541"/>
+  <node id="974838743" version="1" timestamp="2010-11-02T17:06:43Z" lat="59.3678747" lon="24.060931"/>
+  <node id="974838750" version="1" timestamp="2010-11-02T17:06:43Z" lat="59.3781601" lon="24.0565635"/>
+  <node id="974838765" version="1" timestamp="2010-11-02T17:06:43Z" lat="59.3774238" lon="24.0608944"/>
+  <node id="974838809" version="1" timestamp="2010-11-02T17:06:44Z" lat="59.3705848" lon="24.0577485"/>
+  <node id="974838812" version="1" timestamp="2010-11-02T17:06:44Z" lat="59.3740929" lon="24.0564896"/>
+  <node id="974838847" version="1" timestamp="2010-11-02T17:06:45Z" lat="59.3691953" lon="24.0585866"/>
+  <node id="974838861" version="1" timestamp="2010-11-02T17:06:45Z" lat="59.3793631" lon="24.0602835"/>
+  <node id="974838906" version="1" timestamp="2010-11-02T17:06:46Z" lat="59.3761711" lon="24.0617588"/>
+  <node id="974838932" version="1" timestamp="2010-11-02T17:06:47Z" lat="59.3700068" lon="24.0619856"/>
+  <node id="974839016" version="1" timestamp="2010-11-02T17:06:48Z" lat="59.3785046" lon="24.0588653"/>
+  <node id="974839050" version="1" timestamp="2010-11-02T17:06:49Z" lat="59.3744807" lon="24.0565378"/>
+  <node id="974839065" version="1" timestamp="2010-11-02T17:06:49Z" lat="59.368704" lon="24.0595056"/>
+  <node id="974839081" version="1" timestamp="2010-11-02T17:06:49Z" lat="59.376418" lon="24.0537053"/>
+  <node id="974839209" version="1" timestamp="2010-11-02T17:06:51Z" lat="59.3693895" lon="24.0633043"/>
+  <node id="974839291" version="1" timestamp="2010-11-02T17:06:53Z" lat="59.3786685" lon="24.0583962"/>
+  <node id="974839306" version="1" timestamp="2010-11-02T17:06:53Z" lat="59.374547" lon="24.0558294"/>
+  <node id="974839348" version="1" timestamp="2010-11-02T17:06:54Z" lat="59.3680832" lon="24.060488"/>
+  <node id="974839360" version="1" timestamp="2010-11-02T17:06:54Z" lat="59.3770182" lon="24.0549707"/>
+  <node id="974839455" version="1" timestamp="2010-11-02T17:06:56Z" lat="59.3749209" lon="24.0547253"/>
+  <node id="974839469" version="1" timestamp="2010-11-02T17:06:57Z" lat="59.3792464" lon="24.0580035"/>
+  <node id="974839530" version="1" timestamp="2010-11-02T17:06:58Z" lat="59.3690156" lon="24.0609936"/>
+  <node id="974839570" version="1" timestamp="2010-11-02T17:06:59Z" lat="59.3776794" lon="24.054098"/>
+  <node id="974839663" version="1" timestamp="2010-11-02T17:07:01Z" lat="59.375326" lon="24.0550471"/>
+  <node id="974839702" version="1" timestamp="2010-11-02T17:07:02Z" lat="59.3764141" lon="24.0623515"/>
+  <node id="974839765" version="1" timestamp="2010-11-02T17:07:04Z" lat="59.3775488" lon="24.0590671"/>
+  <node id="974839804" version="1" timestamp="2010-11-02T17:07:05Z" lat="59.3706888" lon="24.0573016"/>
+  <node id="974839806" version="1" timestamp="2010-11-02T17:07:05Z" lat="59.3736093" lon="24.0562535"/>
+  <node id="974839835" version="1" timestamp="2010-11-02T17:07:05Z" lat="59.3699332" lon="24.058334"/>
+  <node id="974839841" version="1" timestamp="2010-11-02T17:07:05Z" lat="59.3765764" lon="24.0544853"/>
+  <node id="974839898" version="1" timestamp="2010-11-02T17:07:06Z" lat="59.3699111" lon="24.0617304"/>
+  <node id="974839930" version="1" timestamp="2010-11-02T17:07:07Z" lat="59.3754883" lon="24.0528904"/>
+  <node id="974839940" version="1" timestamp="2010-11-02T17:07:07Z" lat="59.3743899" lon="24.0552222"/>
+  <node id="974839965" version="1" timestamp="2010-11-02T17:07:07Z" lat="59.3686843" lon="24.0593034"/>
+  <node id="974839972" version="1" timestamp="2010-11-02T17:07:07Z" lat="59.3774099" lon="24.0538635"/>
+  <node id="974840041" version="1" timestamp="2010-11-02T17:07:09Z" lat="59.3697565" lon="24.0626068"/>
+  <node id="974840091" version="1" timestamp="2010-11-02T17:07:10Z" lat="59.374972" lon="24.0555806"/>
+  <node id="974840147" version="1" timestamp="2010-11-02T17:07:11Z" lat="59.3796465" lon="24.0586798"/>
+  <node id="974840211" version="1" timestamp="2010-11-02T17:07:12Z" lat="59.3691309" lon="24.0597705"/>
+  <node id="974840215" version="1" timestamp="2010-11-02T17:07:12Z" lat="59.3781851" lon="24.053018"/>
+  <node id="974840315" version="1" timestamp="2010-11-02T17:07:14Z" lat="59.3760346" lon="24.0542562"/>
+  <node id="974840326" version="1" timestamp="2010-11-02T17:07:14Z" lat="59.3768977" lon="24.0614215"/>
+  <node id="974840381" version="1" timestamp="2010-11-02T17:07:16Z" lat="59.3785296" lon="24.0531271"/>
+  <node id="974840423" version="1" timestamp="2010-11-02T17:07:17Z" lat="59.3773377" lon="24.0605453"/>
+  <node id="974840432" version="1" timestamp="2010-11-02T17:07:17Z" lat="59.3699803" lon="24.0580798"/>
+  <node id="974840464" version="1" timestamp="2010-11-02T17:07:18Z" lat="59.3740413" lon="24.0568269"/>
+  <node id="974840482" version="1" timestamp="2010-11-02T17:07:18Z" lat="59.3750401" lon="24.0538359"/>
+  <node id="974840485" version="1" timestamp="2010-11-02T17:07:18Z" lat="59.3692548" lon="24.0584812"/>
+  <node id="974840533" version="1" timestamp="2010-11-02T17:07:19Z" lat="59.378588" lon="24.0604362"/>
+  <node id="974840539" version="1" timestamp="2010-11-02T17:07:19Z" lat="59.3768241" lon="24.0609782"/>
+  <node id="974840581" version="1" timestamp="2010-11-02T17:07:20Z" lat="59.3698497" lon="24.0619086"/>
+  <node id="974840636" version="1" timestamp="2010-11-02T17:07:21Z" lat="59.3777961" lon="24.0603599"/>
+  <node id="974840640" version="1" timestamp="2010-11-02T17:07:21Z" lat="59.374196" lon="24.0564992"/>
+  <node id="974840666" version="1" timestamp="2010-11-02T17:07:21Z" lat="59.3690916" lon="24.0596212"/>
+  <node id="974840675" version="1" timestamp="2010-11-02T17:07:22Z" lat="59.3767042" lon="24.0541853"/>
+  <node id="974840709" version="1" timestamp="2010-11-02T17:07:22Z" lat="59.3796798" lon="24.0601526"/>
+  <node id="974840761" version="1" timestamp="2010-11-02T17:07:24Z" lat="59.3760312" lon="24.0621925"/>
+  <node id="974840779" version="1" timestamp="2010-11-02T17:07:24Z" lat="59.3693934" lon="24.063098"/>
+  <node id="974840803" version="1" timestamp="2010-11-02T17:07:24Z" lat="59.3759772" lon="24.0623853"/>
+  <node id="974840847" version="1" timestamp="2010-11-02T17:07:25Z" lat="59.375763" lon="24.0525686"/>
+  <node id="974840870" version="1" timestamp="2010-11-02T17:07:26Z" lat="59.3785463" lon="24.0583635"/>
+  <node id="974840920" version="1" timestamp="2010-11-02T17:07:27Z" lat="59.3745274" lon="24.0559692"/>
+  <node id="974840977" version="1" timestamp="2010-11-02T17:07:28Z" lat="59.368174" lon="24.0603772"/>
+  <node id="974840993" version="1" timestamp="2010-11-02T17:07:28Z" lat="59.376932" lon="24.0552217"/>
+  <node id="974841113" version="1" timestamp="2010-11-02T17:07:30Z" lat="59.3748231" lon="24.0544984"/>
+  <node id="974841126" version="1" timestamp="2010-11-02T17:07:30Z" lat="59.3796604" lon="24.0581835"/>
+  <node id="974841187" version="1" timestamp="2010-11-02T17:07:31Z" lat="59.3678747" lon="24.0608684"/>
+  <node id="974841205" version="1" timestamp="2010-11-02T17:07:32Z" lat="59.378274" lon="24.0555926"/>
+  <node id="974841370" version="1" timestamp="2010-11-02T17:07:34Z" lat="59.3792853" lon="24.0600326"/>
+  <node id="974841385" version="1" timestamp="2010-11-02T17:07:35Z" lat="59.3763601" lon="24.061383"/>
+  <node id="974841455" version="1" timestamp="2010-11-02T17:07:37Z" lat="59.3784713" lon="24.059138"/>
+  <node id="974841466" version="1" timestamp="2010-11-02T17:07:37Z" lat="59.3707791" lon="24.0571745"/>
+  <node id="974841486" version="1" timestamp="2010-11-02T17:07:37Z" lat="59.3744366" lon="24.0567498"/>
+  <node id="974841498" version="1" timestamp="2010-11-02T17:07:38Z" lat="59.3693529" lon="24.0583909"/>
+  <node id="974841514" version="1" timestamp="2010-11-02T17:07:38Z" lat="59.3767653" lon="24.0556144"/>
+  <node id="974841625" version="1" timestamp="2010-11-02T17:07:40Z" lat="59.3698546" lon="24.06148"/>
+  <node id="974841641" version="1" timestamp="2010-11-02T17:07:41Z" lat="59.3750743" lon="24.0538013"/>
+  <node id="974841695" version="1" timestamp="2010-11-02T17:07:42Z" lat="59.3744488" lon="24.0553042"/>
+  <node id="974841710" version="1" timestamp="2010-11-02T17:07:43Z" lat="59.368753" lon="24.0591541"/>
+  <node id="974841718" version="1" timestamp="2010-11-02T17:07:43Z" lat="59.3772877" lon="24.0540544"/>
+  <node id="974841836" version="1" timestamp="2010-11-02T17:07:45Z" lat="59.3749943" lon="24.0554017"/>
+  <node id="974841892" version="1" timestamp="2010-11-02T17:07:46Z" lat="59.3787547" lon="24.0597435"/>
+  <node id="974841966" version="1" timestamp="2010-11-02T17:07:48Z" lat="59.3685445" lon="24.0611525"/>
+  <node id="974842005" version="1" timestamp="2010-11-02T17:07:48Z" lat="59.3775572" lon="24.0541144"/>
+  <node id="974842113" version="1" timestamp="2010-11-02T17:07:50Z" lat="59.3752177" lon="24.0552871"/>
+  <node id="974842152" version="1" timestamp="2010-11-02T17:07:51Z" lat="59.3763356" lon="24.0626937"/>
+  <node id="974842240" version="1" timestamp="2010-11-02T17:07:53Z" lat="59.3786185" lon="24.0526471"/>
+  <node id="974842259" version="1" timestamp="2010-11-02T17:07:54Z" lat="59.3775961" lon="24.0586308"/>
+  <node id="974842263" version="1" timestamp="2010-11-02T17:07:54Z" lat="59.370416" lon="24.0581453"/>
+  <node id="974842301" version="1" timestamp="2010-11-02T17:07:55Z" lat="59.3691333" lon="24.0586678"/>
+  <node id="974842344" version="1" timestamp="2010-11-02T17:07:56Z" lat="59.3785852" lon="24.060038"/>
+  <node id="974842349" version="1" timestamp="2010-11-02T17:07:56Z" lat="59.3767922" lon="24.0611517"/>
+  <node id="974842385" version="1" timestamp="2010-11-02T17:07:56Z" lat="59.369943" lon="24.0620675"/>
+  <node id="974842435" version="1" timestamp="2010-11-02T17:07:58Z" lat="59.3775099" lon="24.0608289"/>
+  <node id="974842441" version="1" timestamp="2010-11-02T17:07:58Z" lat="59.3741813" lon="24.0563884"/>
+  <node id="974842451" version="1" timestamp="2010-11-02T17:07:58Z" lat="59.3689763" lon="24.059679"/>
+  <node id="974842481" version="1" timestamp="2010-11-02T17:07:58Z" lat="59.3765764" lon="24.0538689"/>
+  <node id="974842534" version="1" timestamp="2010-11-02T17:08:00Z" lat="59.3697369" lon="24.0622842"/>
+  <node id="974842558" version="1" timestamp="2010-11-02T17:08:01Z" lat="59.378988" lon="24.0584889"/>
+  <node id="974842606" version="1" timestamp="2010-11-02T17:08:01Z" lat="59.3745102" lon="24.0553523"/>
+  <node id="974842620" version="1" timestamp="2010-11-02T17:08:02Z" lat="59.3692315" lon="24.0596694"/>
+  <node id="974842648" version="1" timestamp="2010-11-02T17:08:02Z" lat="59.3781212" lon="24.0532907"/>
+  <node id="974842750" version="1" timestamp="2010-11-02T17:08:05Z" lat="59.3758984" lon="24.0545889"/>
+  <node id="974842771" version="1" timestamp="2010-11-02T17:08:05Z" lat="59.3769517" lon="24.0615709"/>
+  <node id="974842773" version="1" timestamp="2010-11-02T17:08:05Z" lat="59.3795631" lon="24.0579817"/>
+  <node id="974842821" version="1" timestamp="2010-11-02T17:08:06Z" lat="59.3679728" lon="24.0606469"/>
+  <node id="974842849" version="1" timestamp="2010-11-02T17:08:07Z" lat="59.378399" lon="24.0547471"/>
+  <node id="974842861" version="1" timestamp="2010-11-02T17:08:07Z" lat="59.3771654" lon="24.060158"/>
+  <node id="974842903" version="1" timestamp="2010-11-02T17:08:08Z" lat="59.3739922" lon="24.0570968"/>
+  <node id="974842951" version="1" timestamp="2010-11-02T17:08:10Z" lat="59.3791186" lon="24.0601471"/>
+  <node id="974842960" version="1" timestamp="2010-11-02T17:08:10Z" lat="59.3764952" lon="24.0611468"/>
+  <node id="974843019" version="1" timestamp="2010-11-02T17:08:11Z" lat="59.3783129" lon="24.0595253"/>
+  <node id="974843053" version="1" timestamp="2010-11-02T17:08:12Z" lat="59.3743114" lon="24.0569474"/>
+  <node id="974843085" version="1" timestamp="2010-11-02T17:08:13Z" lat="59.3695063" lon="24.0583848"/>
+  <node id="974843090" version="1" timestamp="2010-11-02T17:08:13Z" lat="59.3766708" lon="24.0552926"/>
+  <node id="974843215" version="1" timestamp="2010-11-02T17:08:16Z" lat="59.3694228" lon="24.0629294"/>
+  <node id="974843235" version="1" timestamp="2010-11-02T17:08:16Z" lat="59.3752549" lon="24.0535122"/>
+  <node id="974843267" version="1" timestamp="2010-11-02T17:08:17Z" lat="59.3791047" lon="24.0583253"/>
+  <node id="974843290" version="1" timestamp="2010-11-02T17:08:18Z" lat="59.3683359" lon="24.0602183"/>
+  <node id="974843294" version="1" timestamp="2010-11-02T17:08:18Z" lat="59.3769654" lon="24.0554344"/>
+  <node id="974843403" version="1" timestamp="2010-11-02T17:08:20Z" lat="59.3748548" lon="24.0543031"/>
+  <node id="974843459" version="1" timestamp="2010-11-02T17:08:22Z" lat="59.3789519" lon="24.059498"/>
+  <node id="974843523" version="1" timestamp="2010-11-02T17:08:23Z" lat="59.368358" lon="24.0610996"/>
+  <node id="974843535" version="1" timestamp="2010-11-02T17:08:23Z" lat="59.3775016" lon="24.0539889"/>
+  <node id="974843665" version="1" timestamp="2010-11-02T17:08:26Z" lat="59.3750054" lon="24.0556155"/>
+  <node id="974843698" version="1" timestamp="2010-11-02T17:08:27Z" lat="59.3761417" lon="24.0626455"/>
+  <node id="974843749" version="1" timestamp="2010-11-02T17:08:28Z" lat="59.3784602" lon="24.0540817"/>
+  <node id="974843760" version="1" timestamp="2010-11-02T17:08:28Z" lat="59.3778878" lon="24.0576871"/>
+  <node id="974843771" version="1" timestamp="2010-11-02T17:08:29Z" lat="59.3709757" lon="24.0568846"/>
+  <node id="974843841" version="1" timestamp="2010-11-02T17:08:31Z" lat="59.3789325" lon="24.0605889"/>
+  <node id="974843893" version="1" timestamp="2010-11-02T17:08:32Z" lat="59.3765688" lon="24.0609348"/>
+  <node id="974843911" version="1" timestamp="2010-11-02T17:08:32Z" lat="59.3698178" lon="24.0610562"/>
+  <node id="974843980" version="1" timestamp="2010-11-02T17:08:34Z" lat="59.3781268" lon="24.0599453"/>
+  <node id="974844018" version="1" timestamp="2010-11-02T17:08:35Z" lat="59.3742181" lon="24.0569377"/>
+  <node id="974844030" version="1" timestamp="2010-11-02T17:08:35Z" lat="59.3688831" lon="24.059"/>
+  <node id="974844031" version="1" timestamp="2010-11-02T17:08:35Z" lat="59.3771126" lon="24.0544744"/>
+  <node id="974844041" version="1" timestamp="2010-11-02T17:08:36Z" lat="59.3762015" lon="24.0514927"/>
+  <node id="974844101" version="1" timestamp="2010-11-02T17:08:37Z" lat="59.3697688" lon="24.0620627"/>
+  <node id="974844131" version="1" timestamp="2010-11-02T17:08:38Z" lat="59.3749142" lon="24.0551835"/>
+  <node id="974844148" version="1" timestamp="2010-11-02T17:08:38Z" lat="59.3788575" lon="24.0584835"/>
+  <node id="974844194" version="1" timestamp="2010-11-02T17:08:39Z" lat="59.3745618" lon="24.0555403"/>
+  <node id="974844214" version="1" timestamp="2010-11-02T17:08:40Z" lat="59.3691824" lon="24.0595731"/>
+  <node id="974844244" version="1" timestamp="2010-11-02T17:08:40Z" lat="59.3778572" lon="24.053738"/>
+  <node id="974844247" version="1" timestamp="2010-11-02T17:08:40Z" lat="59.3742745" lon="24.0553283"/>
+  <node id="974844354" version="1" timestamp="2010-11-02T17:08:43Z" lat="59.375715" lon="24.0547253"/>
+  <node id="974844371" version="1" timestamp="2010-11-02T17:08:43Z" lat="59.3767676" lon="24.061807"/>
+  <node id="974844429" version="1" timestamp="2010-11-02T17:08:45Z" lat="59.3681176" lon="24.0609888"/>
+  <node id="974844473" version="1" timestamp="2010-11-02T17:08:46Z" lat="59.3780045" lon="24.0570762"/>
+  <node id="974844492" version="1" timestamp="2010-11-02T17:08:46Z" lat="59.377346" lon="24.0597871"/>
+  <node id="974844533" version="1" timestamp="2010-11-02T17:08:47Z" lat="59.3705024" lon="24.0580836"/>
+  <node id="974844544" version="1" timestamp="2010-11-02T17:08:47Z" lat="59.3738032" lon="24.0570389"/>
+  <node id="974844588" version="1" timestamp="2010-11-02T17:08:48Z" lat="59.376078" lon="24.0519289"/>
+  <node id="974844618" version="1" timestamp="2010-11-02T17:08:49Z" lat="59.379552" lon="24.0601908"/>
+  <node id="974844648" version="1" timestamp="2010-11-02T17:08:50Z" lat="59.3761196" lon="24.0620287"/>
+  <node id="974844667" version="1" timestamp="2010-11-02T17:08:51Z" lat="59.3700043" lon="24.0621541"/>
+  <node id="974844697" version="1" timestamp="2010-11-02T17:08:51Z" lat="59.3784629" lon="24.0585271"/>
+  <node id="974844715" version="1" timestamp="2010-11-02T17:08:52Z" lat="59.3744857" lon="24.0561764"/>
+  <node id="974844759" version="1" timestamp="2010-11-02T17:08:53Z" lat="59.3687923" lon="24.0596597"/>
+  <node id="974844764" version="1" timestamp="2010-11-02T17:08:53Z" lat="59.3761519" lon="24.0514383"/>
+  <node id="974844767" version="1" timestamp="2010-11-02T17:08:53Z" lat="59.3765486" lon="24.0536671"/>
+  <node id="974844820" version="1" timestamp="2010-11-02T17:08:54Z" lat="59.3695504" lon="24.0628524"/>
+  <node id="974844895" version="1" timestamp="2010-11-02T17:08:56Z" lat="59.3686721" lon="24.0599246"/>
+  <node id="974844900" version="1" timestamp="2010-11-02T17:08:56Z" lat="59.3768542" lon="24.0556417"/>
+  <node id="974844991" version="1" timestamp="2010-11-02T17:08:58Z" lat="59.3748159" lon="24.0540631"/>
+  <node id="974845003" version="1" timestamp="2010-11-02T17:08:58Z" lat="59.3793881" lon="24.0578998"/>
+  <node id="974845052" version="1" timestamp="2010-11-02T17:08:59Z" lat="59.369386" lon="24.0608732"/>
+  <node id="974845059" version="1" timestamp="2010-11-02T17:09:00Z" lat="59.3777433" lon="24.0540871"/>
+  <node id="974845165" version="1" timestamp="2010-11-02T17:09:02Z" lat="59.3754927" lon="24.0550417"/>
+  <node id="974845179" version="1" timestamp="2010-11-02T17:09:02Z" lat="59.3764952" lon="24.0621829"/>
+  <node id="975056546" version="1" timestamp="2010-11-02T19:29:22Z" lat="59.3790324" lon="24.0716893"/>
+  <node id="975056656" version="1" timestamp="2010-11-02T19:29:25Z" lat="59.3727946" lon="24.0675802"/>
+  <node id="975056679" version="1" timestamp="2010-11-02T19:29:25Z" lat="59.3801643" lon="24.0693311"/>
+  <node id="975056716" version="1" timestamp="2010-11-02T19:29:26Z" lat="59.3794647" lon="24.0733003"/>
+  <node id="975056734" version="1" timestamp="2010-11-02T19:29:27Z" lat="59.3780363" lon="24.0655807"/>
+  <node id="975056766" version="2" timestamp="2010-11-03T17:04:14Z" lat="59.3795671" lon="24.0690551"/>
+  <node id="975056776" version="1" timestamp="2010-11-02T19:29:28Z" lat="59.3792484" lon="24.0710234"/>
+  <node id="975056821" version="1" timestamp="2010-11-02T19:29:29Z" lat="59.3787629" lon="24.0711922"/>
+  <node id="975056833" version="1" timestamp="2010-11-02T19:29:29Z" lat="59.3744202" lon="24.0654438"/>
+  <node id="975056839" version="1" timestamp="2010-11-02T19:29:29Z" lat="59.3792669" lon="24.0649369"/>
+  <node id="975056879" version="1" timestamp="2010-11-02T19:29:30Z" lat="59.3805703" lon="24.0710424"/>
+  <node id="975056895" version="1" timestamp="2010-11-02T19:29:31Z" lat="59.3805659" lon="24.0619889"/>
+  <node id="975056920" version="1" timestamp="2010-11-02T19:29:31Z" lat="59.3792461" lon="24.0696142"/>
+  <node id="975056944" version="2" timestamp="2013-01-28T13:53:44Z" lat="59.3770767" lon="24.0687523"/>
+  <node id="975056952" version="1" timestamp="2010-11-02T19:29:32Z" lat="59.3786505" lon="24.0680425"/>
+  <node id="975057030" version="1" timestamp="2010-11-02T19:29:35Z" lat="59.3799783" lon="24.068786"/>
+  <node id="975057050" version="1" timestamp="2010-11-02T19:29:35Z" lat="59.3729546" lon="24.0587309"/>
+  <node id="975057067" version="1" timestamp="2010-11-02T19:29:36Z" lat="59.3797099" lon="24.0738258"/>
+  <node id="975057072" version="1" timestamp="2010-11-02T19:29:36Z" lat="59.37791" lon="24.0694742"/>
+  <node id="975057089" version="1" timestamp="2010-11-02T19:29:36Z" lat="59.3785446" lon="24.0651722"/>
+  <node id="975057148" version="1" timestamp="2010-11-02T19:29:38Z" lat="59.3788419" lon="24.0707544"/>
+  <node id="975057203" version="2" timestamp="2013-01-28T13:53:44Z" lat="59.3738578" lon="24.060639"/>
+  <node id="975057214" version="1" timestamp="2010-11-02T19:29:40Z" lat="59.3795284" lon="24.0681166"/>
+  <node id="975057254" version="1" timestamp="2010-11-02T19:29:41Z" lat="59.3805489" lon="24.0733047"/>
+  <node id="975057302" version="1" timestamp="2010-11-02T19:29:42Z" lat="59.3772538" lon="24.0680205"/>
+  <node id="975057313" version="1" timestamp="2010-11-02T19:29:42Z" lat="59.3788024" lon="24.0654732"/>
+  <node id="975057322" version="1" timestamp="2010-11-02T19:29:42Z" lat="59.3728779" lon="24.0595929"/>
+  <node id="975057352" version="1" timestamp="2010-11-02T19:29:43Z" lat="59.3784008" lon="24.0688292"/>
+  <node id="975057411" version="1" timestamp="2010-11-02T19:29:44Z" lat="59.3802482" lon="24.065649"/>
+  <node id="975057431" version="1" timestamp="2010-11-02T19:29:45Z" lat="59.3802228" lon="24.0702806"/>
+  <node id="975057464" version="1" timestamp="2010-11-02T19:29:46Z" lat="59.3776196" lon="24.0681459"/>
+  <node id="975057478" version="1" timestamp="2010-11-02T19:29:46Z" lat="59.3798433" lon="24.0603273"/>
+  <node id="975057482" version="1" timestamp="2010-11-02T19:29:46Z" lat="59.3786375" lon="24.069637"/>
+  <node id="975057485" version="1" timestamp="2010-11-02T19:29:46Z" lat="59.3794175" lon="24.0736138"/>
+  <node id="975057526" version="1" timestamp="2010-11-02T19:29:47Z" lat="59.3782858" lon="24.0680014"/>
+  <node id="975057530" version="1" timestamp="2010-11-02T19:29:48Z" lat="59.379497" lon="24.0714567"/>
+  <node id="975057625" version="1" timestamp="2010-11-02T19:29:50Z" lat="59.3730498" lon="24.0601903"/>
+  <node id="975057661" version="1" timestamp="2010-11-02T19:29:51Z" lat="59.3790363" lon="24.0652791"/>
+  <node id="975057697" version="3" timestamp="2024-01-22T17:35:19Z" lat="59.3808665" lon="24.0733956"/>
+  <node id="975057737" version="1" timestamp="2010-11-02T19:29:53Z" lat="59.3793227" lon="24.067749"/>
+  <node id="975057774" version="1" timestamp="2010-11-02T19:29:54Z" lat="59.3794296" lon="24.0709094"/>
+  <node id="975057784" version="1" timestamp="2010-11-02T19:29:54Z" lat="59.3783921" lon="24.0683047"/>
+  <node id="975057822" version="1" timestamp="2010-11-02T19:29:55Z" lat="59.3795818" lon="24.064716"/>
+  <node id="975057826" version="1" timestamp="2010-11-02T19:29:55Z" lat="59.3696475" lon="24.0646213"/>
+  <node id="975057860" version="1" timestamp="2010-11-02T19:29:56Z" lat="59.3804837" lon="24.072841"/>
+  <node id="975057871" version="1" timestamp="2010-11-02T19:29:57Z" lat="59.3780407" lon="24.0691549"/>
+  <node id="975057880" version="1" timestamp="2010-11-02T19:29:57Z" lat="59.3810496" lon="24.062944"/>
+  <node id="975057883" version="1" timestamp="2010-11-02T19:29:57Z" lat="59.3789882" lon="24.0698514"/>
+  <node id="975057916" version="1" timestamp="2010-11-02T19:29:58Z" lat="59.3787463" lon="24.0671589"/>
+  <node id="975057940" version="1" timestamp="2010-11-02T19:29:58Z" lat="59.3792275" lon="24.0716254"/>
+  <node id="975058061" version="1" timestamp="2010-11-02T19:30:01Z" lat="59.380288" lon="24.0700068"/>
+  <node id="975058067" version="2" timestamp="2013-01-28T13:53:44Z" lat="59.3732941" lon="24.0584949"/>
+  <node id="975058134" version="1" timestamp="2010-11-02T19:30:03Z" lat="59.3802813" lon="24.073212"/>
+  <node id="975058148" version="1" timestamp="2010-11-02T19:30:03Z" lat="59.3777798" lon="24.0657485"/>
+  <node id="975058220" version="1" timestamp="2010-11-02T19:30:05Z" lat="59.3788024" lon="24.0716528"/>
+  <node id="975058234" version="1" timestamp="2010-11-02T19:30:09Z" lat="59.3736355" lon="24.0663878"/>
+  <node id="975058253" version="1" timestamp="2010-11-02T19:30:09Z" lat="59.3800936" lon="24.0654668"/>
+  <node id="975058290" version="1" timestamp="2010-11-02T19:30:10Z" lat="59.3807109" lon="24.0716442"/>
+  <node id="975058303" version="1" timestamp="2010-11-02T19:30:11Z" lat="59.3807346" lon="24.0624416"/>
+  <node id="975058310" version="1" timestamp="2010-11-02T19:30:11Z" lat="59.3786816" lon="24.0701797"/>
+  <node id="975058345" version="1" timestamp="2010-11-02T19:30:12Z" lat="59.3769372" lon="24.0684823"/>
+  <node id="975058350" version="1" timestamp="2010-11-02T19:30:12Z" lat="59.3784066" lon="24.0676092"/>
+  <node id="975058480" version="1" timestamp="2010-11-02T19:30:15Z" lat="59.3807937" lon="24.0652957"/>
+  <node id="975058556" version="1" timestamp="2010-11-02T19:30:17Z" lat="59.3803313" lon="24.0714233"/>
+  <node id="975058603" version="1" timestamp="2010-11-02T19:30:18Z" lat="59.3801076" lon="24.0615639"/>
+  <node id="975058610" version="1" timestamp="2010-11-02T19:30:18Z" lat="59.3781738" lon="24.065588"/>
+  <node id="975058660" version="1" timestamp="2010-11-02T19:30:19Z" lat="59.3780558" lon="24.0674268"/>
+  <node id="975058671" version="1" timestamp="2010-11-02T19:30:20Z" lat="59.3787165" lon="24.0708501"/>
+  <node id="975058699" version="1" timestamp="2010-11-02T19:30:22Z" lat="59.3746817" lon="24.0648863"/>
+  <node id="975058726" version="2" timestamp="2013-01-28T13:53:44Z" lat="59.3734408" lon="24.058862"/>
+  <node id="975058729" version="1" timestamp="2010-11-02T19:30:24Z" lat="59.3722265" lon="24.0676244"/>
+  <node id="975058779" version="1" timestamp="2010-11-02T19:30:25Z" lat="59.379662" lon="24.0693587"/>
+  <node id="975058829" version="1" timestamp="2010-11-02T19:30:30Z" lat="59.3807266" lon="24.0727659"/>
+  <node id="975058851" version="1" timestamp="2010-11-02T19:30:32Z" lat="59.3784633" lon="24.0647253"/>
+  <node id="975058898" version="1" timestamp="2010-11-02T19:30:38Z" lat="59.3791416" lon="24.071256"/>
+  <node id="975058923" version="1" timestamp="2010-11-02T19:30:38Z" lat="59.3786534" lon="24.0692111"/>
+  <node id="975058973" version="1" timestamp="2010-11-02T19:30:40Z" lat="59.3810355" lon="24.0642026"/>
+  <node id="975059027" version="1" timestamp="2010-11-02T19:30:41Z" lat="59.3795109" lon="24.0712332"/>
+  <node id="975059036" version="1" timestamp="2010-11-02T19:30:41Z" lat="59.380126" lon="24.0706869"/>
+  <node id="975059049" version="1" timestamp="2010-11-02T19:30:42Z" lat="59.3773786" lon="24.0676557"/>
+  <node id="975059071" version="1" timestamp="2010-11-02T19:30:46Z" lat="59.3801076" lon="24.0603439"/>
+  <node id="975059074" version="1" timestamp="2010-11-02T19:30:46Z" lat="59.3790719" lon="24.0704898"/>
+  <node id="975059079" version="1" timestamp="2010-11-02T19:30:46Z" lat="59.379458" lon="24.0743381"/>
+  <node id="975059141" version="1" timestamp="2010-11-02T19:30:48Z" lat="59.3777575" lon="24.0663104"/>
+  <node id="975059154" version="1" timestamp="2010-11-02T19:30:48Z" lat="59.3789673" lon="24.071516"/>
+  <node id="975059224" version="1" timestamp="2010-11-02T19:30:50Z" lat="59.3728931" lon="24.0673815"/>
+  <node id="975059279" version="1" timestamp="2010-11-02T19:30:51Z" lat="59.3801373" lon="24.0690043"/>
+  <node id="975059284" version="1" timestamp="2010-11-02T19:30:51Z" lat="59.3729615" lon="24.0593694"/>
+  <node id="975059309" version="1" timestamp="2010-11-02T19:30:52Z" lat="59.3795007" lon="24.0734637"/>
+  <node id="975059349" version="1" timestamp="2010-11-02T19:30:53Z" lat="59.376763" lon="24.0679464"/>
+  <node id="975059361" version="1" timestamp="2010-11-02T19:30:53Z" lat="59.3790231" lon="24.0661117"/>
+  <node id="975059369" version="1" timestamp="2010-11-02T19:30:53Z" lat="59.379274" lon="24.0708273"/>
+  <node id="975059478" version="1" timestamp="2010-11-02T19:30:56Z" lat="59.3793006" lon="24.0647105"/>
+  <node id="975059484" version="1" timestamp="2010-11-02T19:30:56Z" lat="59.3806434" lon="24.0727306"/>
+  <node id="975059512" version="1" timestamp="2010-11-02T19:30:56Z" lat="59.3778026" lon="24.068545"/>
+  <node id="975059532" version="1" timestamp="2010-11-02T19:30:57Z" lat="59.3810327" lon="24.0635567"/>
+  <node id="975059571" version="1" timestamp="2010-11-02T19:30:58Z" lat="59.3771405" lon="24.0687673"/>
+  <node id="975059583" version="1" timestamp="2010-11-02T19:30:58Z" lat="59.3787144" lon="24.0677175"/>
+  <node id="975059756" version="1" timestamp="2010-11-02T19:31:01Z" lat="59.3798869" lon="24.0688757"/>
+  <node id="975059777" version="1" timestamp="2010-11-02T19:31:02Z" lat="59.373008" lon="24.0586306"/>
+  <node id="975059799" version="1" timestamp="2010-11-02T19:31:03Z" lat="59.3798921" lon="24.0737728"/>
+  <node id="975059815" version="2" timestamp="2013-01-28T13:53:44Z" lat="59.3779888" lon="24.0699675"/>
+  <node id="975059857" version="1" timestamp="2010-11-02T19:31:04Z" lat="59.3785004" lon="24.0650582"/>
+  <node id="975059929" version="1" timestamp="2010-11-02T19:31:05Z" lat="59.3789371" lon="24.0709185"/>
+  <node id="975059977" version="1" timestamp="2010-11-02T19:31:07Z" lat="59.3796802" lon="24.0651742"/>
+  <node id="975059979" version="2" timestamp="2013-01-28T13:53:44Z" lat="59.3735833" lon="24.0612717"/>
+  <node id="975059994" version="1" timestamp="2010-11-02T19:31:07Z" lat="59.3794384" lon="24.0670788"/>
+  <node id="975060029" version="1" timestamp="2010-11-02T19:31:09Z" lat="59.3806119" lon="24.073446"/>
+  <node id="975060037" version="1" timestamp="2010-11-02T19:31:09Z" lat="59.3771841" lon="24.0673706"/>
+  <node id="975060057" version="1" timestamp="2010-11-02T19:31:09Z" lat="59.3786319" lon="24.0671395"/>
+  <node id="975060073" version="1" timestamp="2010-11-02T19:31:10Z" lat="59.3783688" lon="24.0686924"/>
+  <node id="975060141" version="1" timestamp="2010-11-02T19:31:12Z" lat="59.3804" lon="24.0657208"/>
+  <node id="975060145" version="1" timestamp="2010-11-02T19:31:13Z" lat="59.3693606" lon="24.0635227"/>
+  <node id="975060155" version="1" timestamp="2010-11-02T19:31:13Z" lat="59.3804381" lon="24.0709762"/>
+  <node id="975060185" version="1" timestamp="2010-11-02T19:31:14Z" lat="59.3803101" lon="24.0620166"/>
+  <node id="975060188" version="1" timestamp="2010-11-02T19:31:14Z" lat="59.3787815" lon="24.0697328"/>
+  <node id="975060195" version="1" timestamp="2010-11-02T19:31:14Z" lat="59.3792892" lon="24.0734593"/>
+  <node id="975060222" version="1" timestamp="2010-11-02T19:31:15Z" lat="59.3781952" lon="24.0679649"/>
+  <node id="975060230" version="1" timestamp="2010-11-02T19:31:16Z" lat="59.3793529" lon="24.0714704"/>
+  <node id="975060259" version="1" timestamp="2010-11-02T19:31:17Z" lat="59.3729801" lon="24.0599714"/>
+  <node id="975060262" version="2" timestamp="2013-01-28T13:53:44Z" lat="59.371574" lon="24.0674725"/>
+  <node id="975060287" version="1" timestamp="2010-11-02T19:31:18Z" lat="59.3790504" lon="24.0650141"/>
+  <node id="975060311" version="2" timestamp="2022-02-06T18:21:30Z" lat="59.380782" lon="24.0728027"/>
+  <node id="975060321" version="1" timestamp="2010-11-02T19:31:20Z" lat="59.3793111" lon="24.0683327"/>
+  <node id="975060345" version="1" timestamp="2010-11-02T19:31:21Z" lat="59.378958" lon="24.0711739"/>
+  <node id="975060353" version="1" timestamp="2010-11-02T19:31:21Z" lat="59.3784385" lon="24.0681793"/>
+  <node id="975060380" version="1" timestamp="2010-11-02T19:31:22Z" lat="59.3809258" lon="24.0650086"/>
+  <node id="975060382" version="1" timestamp="2010-11-02T19:31:22Z" lat="59.3697346" lon="24.0648973"/>
+  <node id="975060404" version="1" timestamp="2010-11-02T19:31:23Z" lat="59.3780378" lon="24.069383"/>
+  <node id="975060407" version="1" timestamp="2010-11-02T19:31:24Z" lat="59.380923" lon="24.0627342"/>
+  <node id="975060410" version="1" timestamp="2010-11-02T19:31:24Z" lat="59.3791485" lon="24.0699426"/>
+  <node id="975060432" version="1" timestamp="2010-11-02T19:31:25Z" lat="59.3779861" lon="24.0671304"/>
+  <node id="975060439" version="1" timestamp="2010-11-02T19:31:25Z" lat="59.379195" lon="24.071744"/>
+  <node id="975060517" version="1" timestamp="2010-11-02T19:31:28Z" lat="59.3725022" lon="24.0675968"/>
+  <node id="975060567" version="1" timestamp="2010-11-02T19:31:30Z" lat="59.3802588" lon="24.0697021"/>
+  <node id="975060586" version="1" timestamp="2010-11-02T19:31:30Z" lat="59.3793545" lon="24.0732694"/>
+  <node id="975060620" version="1" timestamp="2010-11-02T19:31:32Z" lat="59.3778597" lon="24.0656245"/>
+  <node id="975060668" version="1" timestamp="2010-11-02T19:31:33Z" lat="59.3787559" lon="24.0715388"/>
+  <node id="975060683" version="1" timestamp="2010-11-02T19:31:34Z" lat="59.3740827" lon="24.065902"/>
+  <node id="975060713" version="1" timestamp="2010-11-02T19:31:35Z" lat="59.3805815" lon="24.0714123"/>
+  <node id="975060746" version="1" timestamp="2010-11-02T19:31:35Z" lat="59.3806222" lon="24.0621822"/>
+  <node id="975060748" version="1" timestamp="2010-11-02T19:31:36Z" lat="59.3792925" lon="24.0690213"/>
+  <node id="975060770" version="2" timestamp="2013-01-28T13:53:44Z" lat="59.3769936" lon="24.0685984"/>
+  <node id="975060795" version="1" timestamp="2010-11-02T19:31:37Z" lat="59.3783555" lon="24.0680197"/>
+  <node id="975060867" version="1" timestamp="2010-11-02T19:31:40Z" lat="59.3800833" lon="24.0688056"/>
+  <node id="975060882" version="1" timestamp="2010-11-02T19:31:41Z" lat="59.3802115" lon="24.0713847"/>
+  <node id="975060906" version="1" timestamp="2010-11-02T19:31:42Z" lat="59.3800823" lon="24.0611222"/>
+  <node id="975060911" version="1" timestamp="2010-11-02T19:31:42Z" lat="59.3784052" lon="24.0654276"/>
+  <node id="975060952" version="1" timestamp="2010-11-02T19:31:44Z" lat="59.378742" lon="24.0706723"/>
+  <node id="975060974" version="1" timestamp="2010-11-02T19:31:45Z" lat="59.374842" lon="24.0644943"/>
+  <node id="975060986" version="2" timestamp="2013-01-28T13:53:44Z" lat="59.3739007" lon="24.0599368"/>
+  <node id="975061031" version="1" timestamp="2010-11-02T19:31:47Z" lat="59.3803735" lon="24.0730265"/>
+  <node id="975061035" version="1" timestamp="2010-11-02T19:31:47Z" lat="59.377245" lon="24.0683739"/>
+  <node id="975061058" version="1" timestamp="2010-11-02T19:31:47Z" lat="59.3786375" lon="24.0650491"/>
+  <node id="975061075" version="1" timestamp="2010-11-02T19:31:48Z" lat="59.379181" lon="24.0712059"/>
+  <node id="975061095" version="1" timestamp="2010-11-02T19:31:49Z" lat="59.3785227" lon="24.0689204"/>
+  <node id="975061133" version="1" timestamp="2010-11-02T19:31:51Z" lat="59.3810065" lon="24.0638413"/>
+  <node id="975061146" version="1" timestamp="2010-11-02T19:31:51Z" lat="59.3800946" lon="24.0704396"/>
+  <node id="975061172" version="1" timestamp="2010-11-02T19:31:53Z" lat="59.3774803" lon="24.0679578"/>
+  <node id="975061179" version="1" timestamp="2010-11-02T19:31:53Z" lat="59.3799923" lon="24.0603328"/>
+  <node id="975061182" version="1" timestamp="2010-11-02T19:31:53Z" lat="59.3786003" lon="24.0699107"/>
+  <node id="975061197" version="1" timestamp="2010-11-02T19:31:54Z" lat="59.3795187" lon="24.0739186"/>
+  <node id="975061206" version="1" timestamp="2010-11-02T19:31:54Z" lat="59.377646" lon="24.0660404"/>
+  <node id="975061214" version="1" timestamp="2010-11-02T19:31:54Z" lat="59.3795713" lon="24.0713199"/>
+  <node id="975061267" version="2" timestamp="2013-01-28T13:53:44Z" lat="59.3732911" lon="24.0610915"/>
+  <node id="975061270" version="1" timestamp="2010-11-02T19:31:57Z" lat="59.3729353" lon="24.0671938"/>
+  <node id="975061282" version="1" timestamp="2010-11-02T19:31:57Z" lat="59.3792781" lon="24.0661127"/>
+  <node id="975061304" version="1" timestamp="2010-11-02T19:31:58Z" lat="59.3729801" lon="24.059114"/>
+  <node id="975061311" version="1" timestamp="2010-11-02T19:31:58Z" lat="59.3795367" lon="24.0736978"/>
+  <node id="975061317" version="1" timestamp="2010-11-02T19:31:59Z" lat="59.3768937" lon="24.0682827"/>
+  <node id="975061340" version="1" timestamp="2010-11-02T19:32:00Z" lat="59.3792438" lon="24.0669965"/>
+  <node id="975061353" version="1" timestamp="2010-11-02T19:32:00Z" lat="59.3793692" lon="24.0707498"/>
+  <node id="975061386" version="1" timestamp="2010-11-02T19:32:02Z" lat="59.3784792" lon="24.0684643"/>
+  <node id="975061409" version="1" timestamp="2010-11-02T19:32:03Z" lat="59.3794525" lon="24.0645835"/>
+  <node id="975061411" version="1" timestamp="2010-11-02T19:32:03Z" lat="59.3694759" lon="24.0640472"/>
+  <node id="975061427" version="1" timestamp="2010-11-02T19:32:04Z" lat="59.3805557" lon="24.0728277"/>
+  <node id="975061433" version="1" timestamp="2010-11-02T19:32:04Z" lat="59.3778752" lon="24.0689554"/>
+  <node id="975061438" version="1" timestamp="2010-11-02T19:32:04Z" lat="59.3810664" lon="24.0633249"/>
+  <node id="975061454" version="1" timestamp="2010-11-02T19:32:06Z" lat="59.3788073" lon="24.0673812"/>
+  <node id="975061541" version="1" timestamp="2010-11-02T19:32:10Z" lat="59.3797815" lon="24.0693104"/>
+  <node id="975061545" version="1" timestamp="2010-11-02T19:32:10Z" lat="59.3730847" lon="24.0587765"/>
+  <node id="975061582" version="1" timestamp="2010-11-02T19:32:11Z" lat="59.380144" lon="24.0735388"/>
+  <node id="975061585" version="2" timestamp="2013-01-28T13:53:44Z" lat="59.3778571" lon="24.0706147"/>
+  <node id="975061588" version="1" timestamp="2010-11-02T19:32:11Z" lat="59.3776033" lon="24.0658178"/>
+  <node id="975061637" version="1" timestamp="2010-11-02T19:32:13Z" lat="59.3786882" lon="24.0694961"/>
+  <node id="975061661" version="1" timestamp="2010-11-02T19:32:14Z" lat="59.3788767" lon="24.0714977"/>
+  <node id="975061678" version="1" timestamp="2010-11-02T19:32:15Z" lat="59.3732193" lon="24.0668681"/>
+  <node id="975061709" version="1" timestamp="2010-11-02T19:32:16Z" lat="59.3798574" lon="24.0654502"/>
+  <node id="975061743" version="1" timestamp="2010-11-02T19:32:16Z" lat="59.3805956" lon="24.0722845"/>
+  <node id="975061781" version="1" timestamp="2010-11-02T19:32:17Z" lat="59.3808837" lon="24.0625852"/>
+  <node id="975061783" version="1" timestamp="2010-11-02T19:32:17Z" lat="59.3787025" lon="24.0704442"/>
+  <node id="975061794" version="1" timestamp="2010-11-02T19:32:18Z" lat="59.3806614" lon="24.0737198"/>
+  <node id="975061831" version="1" timestamp="2010-11-02T19:32:18Z" lat="59.3771666" lon="24.0671711"/>
+  <node id="975061836" version="1" timestamp="2010-11-02T19:32:19Z" lat="59.3785111" lon="24.067331"/>
+  <node id="975061948" version="1" timestamp="2010-11-02T19:32:21Z" lat="59.3806531" lon="24.0654447"/>
+  <node id="975061983" version="1" timestamp="2010-11-02T19:32:22Z" lat="59.3803903" lon="24.0710921"/>
+  <node id="975062008" version="1" timestamp="2010-11-02T19:32:23Z" lat="59.3802229" lon="24.0619945"/>
+  <node id="975062014" version="1" timestamp="2010-11-02T19:32:23Z" lat="59.3789116" lon="24.0696872"/>
+  <node id="975062089" version="1" timestamp="2010-11-02T19:32:24Z" lat="59.3781116" lon="24.0678008"/>
+  <node id="975062114" version="1" timestamp="2010-11-02T19:32:25Z" lat="59.3792554" lon="24.071484"/>
+  <node id="975062178" version="1" timestamp="2010-11-02T19:32:27Z" lat="59.3718665" lon="24.0675029"/>
+  <node id="975062185" version="1" timestamp="2010-11-02T19:32:27Z" lat="59.3728849" lon="24.0597753"/>
+  <node id="975062196" version="1" timestamp="2010-11-02T19:32:27Z" lat="59.3792022" lon="24.0651025"/>
+  <node id="975062225" version="1" timestamp="2010-11-02T19:32:28Z" lat="59.3807829" lon="24.0726334"/>
+  <node id="975062230" version="1" timestamp="2010-11-02T19:32:28Z" lat="59.3784121" lon="24.0648074"/>
+  <node id="975062268" version="1" timestamp="2010-11-02T19:32:30Z" lat="59.379037" lon="24.0711466"/>
+  <node id="975062324" version="1" timestamp="2010-11-02T19:32:31Z" lat="59.3785547" lon="24.0681451"/>
+  <node id="975062371" version="1" timestamp="2010-11-02T19:32:32Z" lat="59.3809933" lon="24.0646553"/>
+  <node id="975062402" version="1" timestamp="2010-11-02T19:32:33Z" lat="59.3802385" lon="24.070921"/>
+  <node id="975062433" version="1" timestamp="2010-11-02T19:32:34Z" lat="59.3772596" lon="24.0672965"/>
+  <node id="975062443" version="1" timestamp="2010-11-02T19:32:34Z" lat="59.3801245" lon="24.0606585"/>
+  <node id="975062446" version="1" timestamp="2010-11-02T19:32:34Z" lat="59.3791578" lon="24.0700612"/>
+  <node id="975062497" version="1" timestamp="2010-11-02T19:32:36Z" lat="59.3779164" lon="24.0667792"/>
+  <node id="2132396830" version="1" timestamp="2013-01-28T13:53:21Z" lat="59.3699064" lon="24.0647948"/>
+  <node id="2132396832" version="1" timestamp="2013-01-28T13:53:21Z" lat="59.3702223" lon="24.0646716"/>
+  <node id="2132396838" version="2" timestamp="2019-03-11T20:07:42Z" lat="59.3711619" lon="24.0663763"/>
+  <node id="2132396839" version="1" timestamp="2013-01-28T13:53:21Z" lat="59.3712679" lon="24.063142"/>
+  <node id="2132396842" version="1" timestamp="2013-01-28T13:53:21Z" lat="59.3715589" lon="24.0655302"/>
+  <node id="2132396848" version="1" timestamp="2013-01-28T13:53:21Z" lat="59.3731452" lon="24.0587653"/>
+  <node id="2132396864" version="1" timestamp="2013-01-28T13:53:22Z" lat="59.3748618" lon="24.0642039"/>
+  <node id="2132396865" version="1" timestamp="2013-01-28T13:53:22Z" lat="59.3749488" lon="24.063972"/>
+  <node id="2132396867" version="1" timestamp="2013-01-28T13:53:22Z" lat="59.3752253" lon="24.0634826"/>
+  <node id="2132396870" version="1" timestamp="2013-01-28T13:53:22Z" lat="59.3754177" lon="24.0630703"/>
+  <node id="2132396876" version="1" timestamp="2013-01-28T13:53:22Z" lat="59.3757468" lon="24.0627408"/>
+  <node id="2132396883" version="1" timestamp="2013-01-28T13:53:22Z" lat="59.3761543" lon="24.0637061"/>
+  <node id="2132396885" version="1" timestamp="2013-01-28T13:53:22Z" lat="59.3761952" lon="24.0660735"/>
+  <node id="2132396886" version="1" timestamp="2013-01-28T13:53:22Z" lat="59.3763356" lon="24.0643305"/>
+  <node id="2132396887" version="1" timestamp="2013-01-28T13:53:22Z" lat="59.3763796" lon="24.0657592"/>
+  <node id="2132396888" version="1" timestamp="2013-01-28T13:53:22Z" lat="59.3764272" lon="24.0653725"/>
+  <node id="2132396889" version="1" timestamp="2013-01-28T13:53:22Z" lat="59.3764245" lon="24.0655788"/>
+  <node id="2132396891" version="1" timestamp="2013-01-28T13:53:22Z" lat="59.37653" lon="24.0650117"/>
+  <node id="9484093614" version="1" timestamp="2022-02-06T18:21:30Z" lat="59.3804416" lon="24.0740935"/>
+  <node id="9484093615" version="2" timestamp="2024-01-22T17:35:19Z" lat="59.3806184" lon="24.0742773"/>
+  <node id="9484108434" version="1" timestamp="2022-02-06T18:21:30Z" lat="59.3807468" lon="24.0738761"/>
+  <node id="9484108435" version="1" timestamp="2022-02-06T18:21:30Z" lat="59.3808535" lon="24.0730372"/>
+  <node id="9484108436" version="1" timestamp="2022-02-06T18:21:30Z" lat="59.3760059" lon="24.0634102"/>
+  <node id="9484108441" version="1" timestamp="2022-02-06T18:21:30Z" lat="59.3758541" lon="24.0628887"/>
+  <node id="9484108442" version="1" timestamp="2022-02-06T18:21:30Z" lat="59.3751353" lon="24.0636419"/>
+  <node id="9484108490" version="1" timestamp="2022-02-06T18:21:30Z" lat="59.3761296" lon="24.0661776"/>
+  <node id="9484108491" version="1" timestamp="2022-02-06T18:21:30Z" lat="59.3778874" lon="24.0711016"/>
+  <node id="9484108492" version="1" timestamp="2022-02-06T18:21:30Z" lat="59.3789791" lon="24.0741565"/>
+  <node id="9484108493" version="1" timestamp="2022-02-06T18:21:30Z" lat="59.3791175" lon="24.0741302"/>
+  <node id="9484108494" version="1" timestamp="2022-02-06T18:21:30Z" lat="59.3792292" lon="24.0745115"/>
+  <node id="9484108495" version="1" timestamp="2022-02-06T18:21:30Z" lat="59.3793832" lon="24.0744983"/>
+  <way id="83705852" version="1" timestamp="2010-11-02T17:09:37Z">
+    <nd ref="974840803"/>
+    <nd ref="974843698"/>
+    <nd ref="974842152"/>
+    <nd ref="974839702"/>
+    <nd ref="974845179"/>
+    <nd ref="974844371"/>
+    <nd ref="974842771"/>
+    <nd ref="974840326"/>
+    <nd ref="974838688"/>
+    <nd ref="974842349"/>
+    <nd ref="974840539"/>
+    <nd ref="974838294"/>
+    <nd ref="974843893"/>
+    <nd ref="974842960"/>
+    <nd ref="974841385"/>
+    <nd ref="974838906"/>
+    <nd ref="974844648"/>
+    <nd ref="974840761"/>
+    <nd ref="974840803"/>
+    <tag k="landuse" v="meadow"/>
+  </way>
+  <way id="83705855" version="1" timestamp="2010-11-02T17:09:41Z">
+    <nd ref="974844247"/>
+    <nd ref="974839806"/>
+    <nd ref="974838207"/>
+    <nd ref="974844544"/>
+    <nd ref="974842903"/>
+    <nd ref="974840464"/>
+    <nd ref="974838812"/>
+    <nd ref="974842441"/>
+    <nd ref="974840640"/>
+    <nd ref="974838361"/>
+    <nd ref="974844018"/>
+    <nd ref="974843053"/>
+    <nd ref="974841486"/>
+    <nd ref="974839050"/>
+    <nd ref="974844715"/>
+    <nd ref="974840920"/>
+    <nd ref="974839306"/>
+    <nd ref="974844194"/>
+    <nd ref="974842606"/>
+    <nd ref="974841695"/>
+    <nd ref="974839940"/>
+    <nd ref="974844247"/>
+    <tag k="landuse" v="meadow"/>
+  </way>
+  <way id="83717149" version="2" timestamp="2011-04-18T14:13:23Z">
+    <nd ref="975059929"/>
+    <nd ref="975059074"/>
+    <nd ref="975062446"/>
+    <nd ref="975060410"/>
+  </way>
+  <way id="83717153" version="2" timestamp="2011-04-18T14:13:28Z">
+    <nd ref="975060952"/>
+    <nd ref="975058671"/>
+    <nd ref="975056821"/>
+    <nd ref="975060668"/>
+    <nd ref="975058220"/>
+    <nd ref="975061661"/>
+    <nd ref="975059154"/>
+    <nd ref="975056546"/>
+    <nd ref="975060439"/>
+    <nd ref="975057940"/>
+    <nd ref="975062114"/>
+    <nd ref="975060230"/>
+    <nd ref="975057530"/>
+    <nd ref="975061214"/>
+    <nd ref="975059027"/>
+    <nd ref="975057774"/>
+    <nd ref="975061353"/>
+    <nd ref="975059369"/>
+    <nd ref="975056776"/>
+    <nd ref="975061075"/>
+    <nd ref="975058898"/>
+    <nd ref="975062268"/>
+    <nd ref="975060345"/>
+    <nd ref="975059929"/>
+  </way>
+  <way id="83717167" version="2" timestamp="2013-01-28T13:53:29Z">
+    <nd ref="975057322"/>
+    <nd ref="975062185"/>
+    <nd ref="975060259"/>
+    <nd ref="975057625"/>
+    <nd ref="975061267"/>
+    <nd ref="975059979"/>
+    <nd ref="975057203"/>
+    <nd ref="975060986"/>
+    <nd ref="975058726"/>
+    <nd ref="975058067"/>
+    <nd ref="2132396848"/>
+    <nd ref="975061545"/>
+    <nd ref="975059777"/>
+    <nd ref="975057050"/>
+    <nd ref="975061304"/>
+    <nd ref="975059284"/>
+    <nd ref="975057322"/>
+    <tag k="landuse" v="meadow"/>
+  </way>
+  <way id="83717169" version="2" timestamp="2011-04-18T14:13:23Z">
+    <nd ref="975060410"/>
+    <nd ref="975056920"/>
+    <nd ref="975060748"/>
+    <nd ref="975060321"/>
+    <nd ref="975057737"/>
+    <nd ref="975061340"/>
+    <nd ref="975059361"/>
+    <nd ref="975057313"/>
+    <nd ref="975061058"/>
+    <nd ref="975058851"/>
+    <nd ref="975062230"/>
+    <nd ref="975059857"/>
+    <nd ref="975057089"/>
+    <nd ref="975060911"/>
+    <nd ref="975058610"/>
+    <nd ref="975056734"/>
+    <nd ref="975060620"/>
+    <nd ref="975058148"/>
+    <nd ref="975061588"/>
+    <nd ref="975061206"/>
+    <nd ref="975059141"/>
+    <nd ref="975062497"/>
+    <nd ref="975060432"/>
+    <nd ref="975058660"/>
+    <nd ref="975062089"/>
+    <nd ref="975060222"/>
+    <nd ref="975057526"/>
+    <nd ref="975060795"/>
+    <nd ref="975058350"/>
+    <nd ref="975061836"/>
+    <nd ref="975060057"/>
+    <nd ref="975057916"/>
+    <nd ref="975061454"/>
+    <nd ref="975059583"/>
+    <nd ref="975056952"/>
+    <nd ref="975062324"/>
+    <nd ref="975060353"/>
+    <nd ref="975057784"/>
+    <nd ref="975061386"/>
+    <nd ref="975060073"/>
+    <nd ref="975057352"/>
+    <nd ref="975061095"/>
+    <nd ref="975058923"/>
+    <nd ref="975061637"/>
+    <nd ref="975057482"/>
+  </way>
+  <way id="109089175" version="1" timestamp="2011-04-18T14:13:15Z">
+    <nd ref="975057482"/>
+    <nd ref="975061182"/>
+    <nd ref="975058310"/>
+    <nd ref="975061783"/>
+    <nd ref="975060952"/>
+  </way>
+  <way id="109089180" version="1" timestamp="2011-04-18T14:13:16Z">
+    <nd ref="975059929"/>
+    <nd ref="975057148"/>
+    <nd ref="975060952"/>
+  </way>
+  <way id="109089189" version="1" timestamp="2011-04-18T14:13:18Z">
+    <nd ref="975060410"/>
+    <nd ref="975057883"/>
+    <nd ref="975062014"/>
+    <nd ref="975060188"/>
+    <nd ref="975057482"/>
+  </way>
+  <way id="1028716322" version="1" timestamp="2022-02-06T18:21:30Z">
+    <nd ref="975061585"/>
+    <nd ref="975059815"/>
+    <nd ref="975057072"/>
+    <nd ref="975060404"/>
+    <nd ref="975057871"/>
+    <nd ref="975061433"/>
+    <nd ref="975059512"/>
+    <nd ref="975057464"/>
+    <nd ref="975061172"/>
+    <nd ref="975059049"/>
+    <nd ref="975062433"/>
+    <nd ref="975061831"/>
+    <nd ref="975060037"/>
+    <nd ref="975057302"/>
+    <nd ref="975061035"/>
+    <nd ref="975059571"/>
+    <nd ref="975056944"/>
+    <nd ref="975060770"/>
+    <nd ref="975058345"/>
+    <nd ref="975061317"/>
+    <nd ref="975059349"/>
+  </way>
+  <way id="1028716323" version="1" timestamp="2022-02-06T18:21:30Z">
+    <nd ref="975061585"/>
+    <nd ref="9484108491"/>
+    <nd ref="9484108492"/>
+    <nd ref="9484108493"/>
+    <nd ref="9484108494"/>
+    <nd ref="9484108495"/>
+    <nd ref="975059079"/>
+  </way>
+  <way id="1028716325" version="2" timestamp="2024-01-22T17:35:19Z">
+    <nd ref="975059079"/>
+    <nd ref="975061197"/>
+    <nd ref="975057485"/>
+    <nd ref="975060195"/>
+    <nd ref="975060586"/>
+    <nd ref="975056716"/>
+    <nd ref="975059309"/>
+    <nd ref="975061311"/>
+    <nd ref="975057067"/>
+    <nd ref="975059799"/>
+    <nd ref="975061582"/>
+    <nd ref="975058134"/>
+    <nd ref="975061031"/>
+    <nd ref="975057254"/>
+    <nd ref="975060029"/>
+    <nd ref="975061794"/>
+    <nd ref="9484093614"/>
+    <nd ref="9484093615"/>
+    <nd ref="9484108434"/>
+    <nd ref="975057697"/>
+    <nd ref="9484108435"/>
+    <nd ref="975060311"/>
+    <nd ref="975062225"/>
+    <nd ref="975058829"/>
+    <nd ref="975059484"/>
+    <nd ref="975061427"/>
+    <nd ref="975057860"/>
+    <nd ref="975061743"/>
+    <nd ref="975058290"/>
+    <nd ref="975060713"/>
+    <nd ref="975056879"/>
+    <nd ref="975060155"/>
+    <nd ref="975061983"/>
+    <nd ref="975058556"/>
+    <nd ref="975060882"/>
+    <nd ref="975062402"/>
+    <nd ref="975059036"/>
+    <nd ref="975061146"/>
+    <nd ref="975057431"/>
+    <nd ref="975058061"/>
+    <nd ref="975060567"/>
+    <nd ref="975056679"/>
+    <nd ref="975059279"/>
+    <nd ref="975060867"/>
+    <nd ref="975057030"/>
+    <nd ref="975059756"/>
+    <nd ref="975061541"/>
+    <nd ref="975058779"/>
+    <nd ref="975056766"/>
+    <nd ref="975057214"/>
+    <nd ref="975059994"/>
+    <nd ref="975061282"/>
+    <nd ref="975057661"/>
+    <nd ref="975060287"/>
+    <nd ref="975062196"/>
+    <nd ref="975056839"/>
+    <nd ref="975059478"/>
+    <nd ref="975061409"/>
+    <nd ref="975057822"/>
+    <nd ref="975059977"/>
+    <nd ref="975061709"/>
+    <nd ref="975058253"/>
+    <nd ref="975057411"/>
+    <nd ref="975060141"/>
+    <nd ref="975061948"/>
+    <nd ref="975058480"/>
+    <nd ref="975060380"/>
+    <nd ref="975062371"/>
+    <nd ref="975058973"/>
+    <nd ref="975061133"/>
+    <nd ref="975059532"/>
+    <nd ref="975061438"/>
+    <nd ref="975057880"/>
+    <nd ref="975060407"/>
+    <nd ref="975061781"/>
+    <nd ref="975058303"/>
+    <nd ref="975060746"/>
+    <nd ref="975056895"/>
+    <nd ref="975060185"/>
+    <nd ref="975062008"/>
+    <nd ref="975058603"/>
+    <nd ref="975060906"/>
+    <nd ref="975062443"/>
+    <nd ref="975059071"/>
+    <nd ref="975061179"/>
+    <nd ref="975057478"/>
+    <nd ref="974840709"/>
+    <nd ref="974844618"/>
+    <nd ref="974838861"/>
+    <nd ref="974841370"/>
+    <nd ref="974842951"/>
+    <nd ref="974843841"/>
+    <nd ref="974838256"/>
+    <nd ref="974840533"/>
+    <nd ref="974842344"/>
+    <nd ref="974841892"/>
+    <nd ref="974843459"/>
+    <nd ref="974838517"/>
+    <nd ref="974840147"/>
+    <nd ref="974841126"/>
+    <nd ref="974842773"/>
+    <nd ref="974845003"/>
+    <nd ref="974839469"/>
+    <nd ref="974843267"/>
+    <nd ref="974842558"/>
+    <nd ref="974844148"/>
+    <nd ref="974839291"/>
+    <nd ref="974840870"/>
+    <nd ref="974844697"/>
+    <nd ref="974839016"/>
+    <nd ref="974841455"/>
+    <nd ref="974843019"/>
+    <nd ref="974843980"/>
+    <nd ref="974838351"/>
+    <nd ref="974840636"/>
+    <nd ref="974842435"/>
+    <nd ref="974838765"/>
+    <nd ref="974840423"/>
+    <nd ref="974842861"/>
+    <nd ref="974844492"/>
+    <nd ref="974838186"/>
+    <nd ref="974839765"/>
+    <nd ref="974842259"/>
+    <nd ref="974843760"/>
+    <nd ref="974844473"/>
+    <nd ref="974838750"/>
+    <nd ref="974841205"/>
+    <nd ref="974842849"/>
+    <nd ref="974843749"/>
+    <nd ref="974838146"/>
+    <nd ref="974840381"/>
+    <nd ref="974842240"/>
+    <nd ref="974838603"/>
+    <nd ref="974840215"/>
+    <nd ref="974842648"/>
+    <nd ref="974844244"/>
+    <nd ref="974845059"/>
+    <nd ref="974839570"/>
+    <nd ref="974842005"/>
+    <nd ref="974843535"/>
+    <nd ref="974839972"/>
+    <nd ref="974841718"/>
+    <nd ref="974844031"/>
+    <nd ref="974838393"/>
+    <nd ref="974839360"/>
+    <nd ref="974840993"/>
+    <nd ref="974843294"/>
+    <nd ref="974844900"/>
+    <nd ref="974841514"/>
+    <nd ref="974843090"/>
+    <nd ref="974838247"/>
+    <nd ref="974839841"/>
+    <nd ref="974840675"/>
+    <nd ref="974842481"/>
+    <nd ref="974844767"/>
+    <nd ref="974839081"/>
+    <nd ref="974838660"/>
+    <nd ref="974840315"/>
+    <nd ref="974842750"/>
+    <nd ref="974844354"/>
+    <nd ref="974845165"/>
+    <nd ref="974839663"/>
+    <nd ref="974842113"/>
+    <nd ref="974843665"/>
+    <nd ref="974840091"/>
+    <nd ref="974841836"/>
+    <nd ref="974844131"/>
+    <nd ref="974838498"/>
+    <nd ref="974839455"/>
+    <nd ref="974841113"/>
+    <nd ref="974843403"/>
+    <nd ref="974844991"/>
+    <nd ref="974840482"/>
+    <nd ref="974841641"/>
+    <nd ref="974843235"/>
+    <nd ref="974838340"/>
+    <nd ref="974839930"/>
+    <nd ref="974840847"/>
+    <nd ref="580375787"/>
+    <nd ref="974844588"/>
+    <nd ref="974844041"/>
+    <nd ref="974844764"/>
+    <nd ref="974838199"/>
+    <nd ref="974843771"/>
+    <nd ref="974841466"/>
+    <nd ref="974839804"/>
+    <nd ref="974838809"/>
+    <nd ref="974844533"/>
+    <nd ref="974842263"/>
+    <nd ref="974840432"/>
+    <nd ref="974839835"/>
+    <nd ref="974838246"/>
+    <nd ref="974843085"/>
+    <nd ref="974841498"/>
+    <nd ref="974840485"/>
+    <nd ref="974838847"/>
+    <nd ref="974842301"/>
+    <nd ref="974838389"/>
+    <nd ref="974844030"/>
+    <nd ref="974841710"/>
+    <nd ref="974839965"/>
+    <nd ref="974839065"/>
+    <nd ref="974844759"/>
+    <nd ref="974842451"/>
+    <nd ref="974840666"/>
+    <nd ref="974844214"/>
+    <nd ref="974842620"/>
+    <nd ref="974840211"/>
+    <nd ref="974838575"/>
+    <nd ref="974844895"/>
+    <nd ref="974843290"/>
+    <nd ref="974840977"/>
+    <nd ref="974839348"/>
+    <nd ref="974842821"/>
+    <nd ref="974841187"/>
+    <nd ref="974838743"/>
+    <nd ref="974844429"/>
+    <nd ref="974843523"/>
+    <nd ref="974841966"/>
+    <nd ref="974839530"/>
+    <nd ref="974845052"/>
+    <nd ref="974838302"/>
+    <nd ref="974843911"/>
+    <nd ref="974841625"/>
+    <nd ref="974839898"/>
+    <nd ref="974838932"/>
+    <nd ref="974844667"/>
+    <nd ref="974842385"/>
+    <nd ref="974840581"/>
+    <nd ref="974844101"/>
+    <nd ref="974842534"/>
+    <nd ref="974840041"/>
+    <nd ref="974838479"/>
+    <nd ref="974844820"/>
+    <nd ref="974843215"/>
+    <nd ref="974840779"/>
+    <nd ref="974839209"/>
+    <nd ref="975060145"/>
+    <nd ref="975061411"/>
+    <nd ref="975057826"/>
+    <nd ref="975060382"/>
+    <nd ref="2132396830"/>
+    <nd ref="2132396832"/>
+    <nd ref="2132396839"/>
+    <nd ref="2132396842"/>
+    <nd ref="2132396838"/>
+    <nd ref="975060262"/>
+    <nd ref="975062178"/>
+    <nd ref="975058729"/>
+    <nd ref="975060517"/>
+    <nd ref="975056656"/>
+    <nd ref="975059224"/>
+    <nd ref="975061270"/>
+    <nd ref="975061678"/>
+    <nd ref="975058234"/>
+    <nd ref="975060683"/>
+    <nd ref="975056833"/>
+    <nd ref="975058699"/>
+    <nd ref="975060974"/>
+    <nd ref="2132396864"/>
+    <nd ref="2132396865"/>
+    <nd ref="9484108442"/>
+    <nd ref="2132396867"/>
+    <nd ref="2132396870"/>
+    <nd ref="2132396876"/>
+    <nd ref="9484108441"/>
+    <nd ref="9484108436"/>
+    <nd ref="2132396883"/>
+    <nd ref="2132396886"/>
+    <nd ref="2132396891"/>
+    <nd ref="2132396888"/>
+    <nd ref="2132396889"/>
+    <nd ref="2132396887"/>
+    <nd ref="2132396885"/>
+    <nd ref="9484108490"/>
+    <nd ref="975059349"/>
+  </way>
+  <relation id="1547624" version="2" timestamp="2022-02-06T18:21:30Z">
+    <member type="way" ref="83717149" role="outer"/>
+    <member type="way" ref="109089180" role="outer"/>
+    <member type="way" ref="109089175" role="outer"/>
+    <member type="way" ref="109089189" role="outer"/>
+    <tag k="natural" v="scrub"/>
+    <tag k="type" v="multipolygon"/>
+  </relation>
+  <relation id="1547627" version="2" timestamp="2022-02-06T18:21:30Z">
+    <member type="way" ref="83717169" role="outer"/>
+    <member type="way" ref="109089189" role="outer"/>
+    <member type="way" ref="83717153" role="outer"/>
+    <member type="way" ref="109089180" role="outer"/>
+    <tag k="landuse" v="meadow"/>
+    <tag k="type" v="multipolygon"/>
+  </relation>
+  <relation id="13766863" version="1" timestamp="2022-02-06T18:21:30Z">
+    <member type="way" ref="1028716325" role="outer"/>
+    <member type="way" ref="1028716323" role="outer"/>
+    <member type="way" ref="1028716322" role="outer"/>
+    <member type="relation" ref="1547627" role="inner"/>
+    <member type="relation" ref="1547624" role="inner"/>
+    <member type="way" ref="83705852" role="inner"/>
+    <member type="way" ref="83705855" role="inner"/>
+    <member type="way" ref="83717167" role="inner"/>
+    <tag k="landuse" v="forest"/>
+    <tag k="type" v="multipolygon"/>
+  </relation>
+</osm>

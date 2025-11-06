@@ -5,6 +5,7 @@ if (project.hasProperty("topobyte")) {
 
 dependencies {
     api project(':osm4j-core')
+    api project(':osm4j-xml')
 
     api 'de.topobyte:jts-utils:0.5.0'
     api 'de.topobyte:jts-medical-kit:0.3.0'
