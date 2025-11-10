@@ -7,26 +7,29 @@ import org.junit.Test;
 import org.locationtech.jts.geom.Coordinate;
 import org.locationtech.jts.geom.Point;
 
-public class NodeBuilderTest {
+public class NodeBuilderTest
+{
 
-    private final NodeBuilder nodeBuilder = new NodeBuilder();
+	private final NodeBuilder nodeBuilder = new NodeBuilder();
 
-    @Test
-    public void testBuildCoordinate() {
-        OsmNode node = new Node(1, 1L, 2L);
+	@Test
+	public void testBuildCoordinate()
+	{
+		OsmNode node = new Node(1, 1L, 2L);
 
-        Coordinate expected = new Coordinate(1.0, 2.0);
-        Coordinate actual = nodeBuilder.buildCoordinate(node);
+		Coordinate expected = new Coordinate(1.0, 2.0);
+		Coordinate actual = nodeBuilder.buildCoordinate(node);
 
-        Assert.assertEquals(expected, actual);
-    }
+		Assert.assertEquals(expected, actual);
+	}
 
-    @Test
-    public void testBuild() {
-        OsmNode node = new Node(1, 1L, 2L);
+	@Test
+	public void testBuild()
+	{
+		OsmNode node = new Node(1, 1L, 2L);
 
-        Coordinate expected = new Coordinate(1.0, 2.0);
-        Point actual = nodeBuilder.build(node);
-        Assert.assertEquals(expected, actual.getCoordinate());
-    }
+		Coordinate expected = new Coordinate(1.0, 2.0);
+		Point actual = nodeBuilder.build(node);
+		Assert.assertEquals(expected, actual.getCoordinate());
+	}
 }
